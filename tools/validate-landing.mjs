@@ -91,8 +91,8 @@ for (const { file, lang } of pages) {
     const href = lang === "en" ? `${other}/` : other === "en" ? "../" : `../${other}/`;
     if (!html.includes(`href="${href}"`) && !html.includes(`href="${href}index.html"`)) fail(`${lang}: missing language link to ${other}`);
     else ok(`${lang}: links to ${other}`);
-    const canonical = `https://cskwork.github.io/aptex/${other === "en" ? "" : `${other}/`}`;
-    if (!html.includes(`hreflang="${other}" href="${canonical}"`)) fail(`${lang}: missing alternate metadata for ${other}`);
+    const relative = (lang === "en" ? "./" : "../") + (other === "en" ? "" : `${other}/`);
+    if (!html.includes(`hreflang="${other}" href="${relative}"`)) fail(`${lang}: missing alternate metadata for ${other}`);
   }
   const figures = (html.match(/<figure/g) || []).length;
   const captions = (html.match(/figcaption class="demo"/g) || []).length;

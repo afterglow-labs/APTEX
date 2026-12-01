@@ -3,6 +3,8 @@
 English · [한국어](ko/README.md) · [简体中文](zh-Hans/README.md) · [繁體中文](zh-Hant/README.md) · [日本語](ja/README.md) · [Español](es/README.md)
 
 - [Setup and operation](../README.md)
+- [APTEX integration tracker](INTEGRATION-TRACKER.md)
+- [APTEX source revisions, merge decisions, and checks](AFTERGLOW-MERGE.md)
 - [Provenance and modifications](PROVENANCE.md)
 - [Verification and known limitations](VERIFICATION.md)
 - [LLM provider templates](llm-providers.md)

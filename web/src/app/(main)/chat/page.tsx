@@ -6,12 +6,14 @@ import { translate as swt } from "@/i18n/runtime";
 import { useI18n } from "@/i18n";
 import { closingQuote, questionMark } from "@/i18n/punctuation";
 import * as React from "react";
+import { useRouter } from "next/navigation";
 
 import {
   ArrowUpIcon,
   Bot,
   ChevronDownIcon,
   ChevronRightIcon,
+  FolderOpenIcon,
   ListChecksIcon,
   Loader2Icon,
   MoreHorizontalIcon,
@@ -849,6 +851,17 @@ const ConversationItem = React.memo(function ConversationItem({
   const renameInputRef = React.useRef<HTMLInputElement>(null);
   const cancelRenameRef = React.useRef(false);
   const pinned = conversationIsPinned(conv);
+  const router = useRouter();
+
+  async function openUploads() {
+    const path = `sessions/conv-${conv.id}/uploads`;
+    try {
+      await api.workspaceMkdir(path);
+      router.push(`/function/workspace?path=${encodeURIComponent(path)}`);
+    } catch (error) {
+      toast.error(swt("interface.m1112", { p0: (error as Error).message }));
+    }
+  }
 
   React.useEffect(() => {
     if (!renaming) return;
@@ -940,6 +953,10 @@ const ConversationItem = React.memo(function ConversationItem({
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end">
           <DropdownMenuGroup>
+            <DropdownMenuItem onSelect={openUploads}>
+              <FolderOpenIcon />
+              {swt("interface.openChatUploads")}
+            </DropdownMenuItem>
             <DropdownMenuItem onSelect={() => onStartRename(conv)}>
               <PencilIcon />
               {swt("interface.m0098")}</DropdownMenuItem>

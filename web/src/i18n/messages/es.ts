@@ -435,6 +435,7 @@ const interfaceMessages: Record<keyof typeof interfaceSource, string> = {
   "m0095": "El agente está en ejecución",
   "m0096": "En ejecución",
   "m0097": "Gestionar conversación «{p0}»",
+  openChatUploads: "Abrir carpeta de archivos subidos",
   "m0098": "Renombrar",
   "m0099": "Desfijar",
   "m0100": "Fijar",

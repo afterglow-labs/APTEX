@@ -54,6 +54,10 @@ generated initial password, so later password changes are managed in APTEX.
 An already initialized administrator is preserved. Odysseus keeps its own
 accounts. The launcher does not mint an Odysseus gateway token.
 
+## Chat uploads
+
+Each chat uses its own folder on the server. Open the conversation menu and choose **Open uploads folder** to see its files in Workspace. On the server, drop a file into `data/sessions/conv-<id>/uploads/` under the APTEX project. For example, chat 18 can read `uploads/notes.txt` after you put `notes.txt` there. Mention the filename in the chat when you want it read. Files dropped by hand do not send a message.
+
 ## Local model
 
 The native start command can use an existing local Ollama model selected with

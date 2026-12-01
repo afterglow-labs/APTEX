@@ -1,3 +1,12 @@
+# Colaborar en APTEX
+
+Conserva la atribución de los componentes y documenta cada incorporación en el registro de integración. La rama de entrega es main. Para los cambios del servidor, usa una base de datos de prueba desechable.
+
+[Instrucciones vigentes](CONTRIBUTING.md) · [Integración y procedencia](docs/AFTERGLOW-MERGE.md)
+
+<details>
+<summary>Proceso histórico de ScopeWeaver</summary>
+
 # Contribuir a ScopeWeaver
 
 [English](CONTRIBUTING.md) · [한국어](CONTRIBUTING.ko.md) · [简体中文](CONTRIBUTING.zh-Hans.md) · [繁體中文](CONTRIBUTING.zh-Hant.md) · [日本語](CONTRIBUTING.ja.md) · Español
@@ -99,3 +108,5 @@ desde `dev`. La comprobación `branch-policy` rechaza otras rutas de PR.
    sin ella.
 
 El mantenedor publica versiones tras una prueba completa de extremo a extremo antes y después de integrar.
+
+</details>

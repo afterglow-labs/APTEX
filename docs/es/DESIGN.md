@@ -1,19 +1,19 @@
-# Presentación ScopeWeaver — DESIGN.md
+# Presentación APTEX — DESIGN.md
 
 [English](../../DESIGN.md) · [한국어](../ko/DESIGN.md) · [简体中文](../zh-Hans/DESIGN.md) · [繁體中文](../zh-Hant/DESIGN.md) · [日本語](../ja/DESIGN.md) · Español
 
 <!-- impeccable:design-schema 1 -->
 
-Página estática GitHub Pages de ScopeWeaver. Inglés predeterminado
+Página estática GitHub Pages de APTEX. Inglés predeterminado
 (`landing/index.html`); coreano, chino simplificado, tradicional, japonés y español son equivalentes
 (`landing/{ko,zh-Hans,zh-Hant,ja,es}/index.html`). HTML/CSS/JS
 simples, sin framework, CDN, seguimiento ni backend. Servida bajo la
-base `/scopeweaver/` (y subdirectorios de idioma) con rutas relativas de recursos.
+base `/APTEX/` (y subdirectorios de idioma) con rutas relativas de recursos.
 
 ## Modo
 
 Persuadir. La superficie es el escaparate: un desarrollador o investigador de seguridad
-debe entender qué es ScopeWeaver, verlo funcionando, comprender cómo fluye una
+debe entender qué es APTEX, verlo funcionando, comprender cómo fluye una
 tarea y cómo la dirige un agente de programación, confiar en los límites y acceder a la
 versión o comandos de configuración.
 
@@ -110,7 +110,7 @@ Up/Down/Home/End; la lista horizontal usa Left/Right.
 Cada captura se etiqueta como datos ficticios. El párrafo del propietario
 solo demuestra orquestación anonimizada, sin objetivos, hallazgos, mensajes,
 uso de modelos ni credenciales. Las afirmaciones se rastrean a README, adaptador,
-PROVENANCE, VERIFICATION y cambios v0.1.0. ScopeWeaver deriva de
+PROVENANCE, VERIFICATION y cambios v0.1.0. APTEX deriva de
 ARTEX bajo AGPL-3.0; uso restringido a investigación aislada local.
 
 ## Verificación realizada (al compilar, sin navegador)

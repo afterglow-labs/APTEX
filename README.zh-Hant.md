@@ -1,3 +1,12 @@
+# APTEX by Afterglow Labs
+
+APTEX 是以 ScopeWeaver 為基礎的獨立應用程式，整合了另外四個 ARTEX 分支中選定的功能。伺服器管理自己的帳號與資料，macOS、iPhone 和 iPad 用戶端都連線至同一台伺服器。
+
+[APTEX 指南](README.md) · [用戶端與聊天檔案](docs/standalone-client.md) · [整合記錄與來源](docs/AFTERGLOW-MERGE.md)
+
+<details>
+<summary>ScopeWeaver 歷史手冊</summary>
+
 <div align="center">
 
 # ScopeWeaver
@@ -687,3 +696,5 @@ ScopeWeaver 衍生自 [Autumn-27/ARTEX](https://github.com/Autumn-27/ARTEX) 上�
 ### 免責聲明
 
 本專案依「現狀」（AS IS）提供，不作任何明示或默示保證。作者與貢獻者對使用本工具造成的任何直接或間接損失、資料遺失、系統損壞或法律爭議均不負責，無論使用是否適當。**下載、安裝或使用本專案，即表示您已閱讀、理解並同意上述全部條款。**
+
+</details>

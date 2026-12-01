@@ -95,7 +95,8 @@ type persistedChatContext struct {
 
 type persistedChatRequest struct {
 	llm.CompletionRequest
-	Attribution json.RawMessage `json:"_scopeweaver_context_attribution,omitempty"`
+	Attribution       json.RawMessage `json:"_aptex_context_attribution,omitempty"`
+	LegacyAttribution json.RawMessage `json:"_scopeweaver_context_attribution,omitempty"`
 }
 
 func chatContextRequestJSON(view chatstate.ContextView) ([]byte, error) {
@@ -108,5 +109,8 @@ func decodeChatContextRequestJSON(raw []byte, view *chatstate.ContextView) error
 	}
 	view.Request = request.CompletionRequest
 	view.Attribution = request.Attribution
+	if len(view.Attribution) == 0 {
+		view.Attribution = request.LegacyAttribution
+	}
 	return nil
 }

@@ -466,7 +466,7 @@ def install() -> None:
     marker = "# Managed by APTEX launcher"
     if desktop.exists() and marker not in desktop.read_text():
         raise ValueError(f"desktop launcher already exists and is not managed by APTEX: {desktop}")
-    icon = ROOT / "web" / "public" / "afterglow.svg"
+    icon = ROOT / "web" / "public" / "logo.png"
     if not icon.is_file():
         raise ValueError(f"APTEX icon is missing: {icon}")
     command = desktop_argument(sys.executable) + " " + desktop_argument(str(script)) + " client"

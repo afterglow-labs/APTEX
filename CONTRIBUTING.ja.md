@@ -1,3 +1,12 @@
+# APTEX への貢献
+
+各コンポーネントの著作権表示を保持し、移植元を統合記録に記載してください。リリースには main ブランチを使用します。サーバーのテストには使い捨てのデータベースを使用してください。
+
+[現行の手順](CONTRIBUTING.md) · [統合記録と出典](docs/AFTERGLOW-MERGE.md)
+
+<details>
+<summary>ScopeWeaver の旧手順</summary>
+
 [English](CONTRIBUTING.md) | [한국어](CONTRIBUTING.ko.md) | [简体中文](CONTRIBUTING.zh-Hans.md) | [繁體中文](CONTRIBUTING.zh-Hant.md) | [日本語](CONTRIBUTING.ja.md) | [Español](CONTRIBUTING.es.md)
 
 <a id="contributing-to-scopeweaver"></a>
@@ -86,3 +95,5 @@ PR に、実行したことと実行できなかったことを記載してく�
    この確認なしではマージしません。
 
 リリースは、マージの前後に完全な E2E テストを行った後、メンテナーが作成します。
+
+</details>

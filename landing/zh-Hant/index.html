@@ -3,33 +3,31 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ScopeWeaver — 自行代管的多代理程式安全研究控制台</title>
+    <title>APTEX — 自行代管的多代理程式安全研究控制台</title>
     <meta
       name="description"
-      content="ScopeWeaver 是自行代管的控制台，協調目標規劃、自主代理程式、資產範圍、覆蓋率與發現記錄，僅供本機隔離安全研究。Go 後端、內嵌 Next.js、PostgreSQL。衍生自 ARTEX，依 AGPL-3.0 授權。"
+      content="APTEX 是自行代管的控制台，協調目標規劃、自主代理程式、資產範圍、覆蓋率與發現記錄，僅供本機隔離安全研究。Go 後端、內嵌 Next.js、PostgreSQL。衍生自 ARTEX，依 AGPL-3.0 授權。"
     />
-    <link rel="canonical" href="https://cskwork.github.io/scopeweaver/zh-Hant/" />
-    <link rel="alternate" hreflang="en" href="https://cskwork.github.io/scopeweaver/" />
-    <link rel="alternate" hreflang="ko" href="https://cskwork.github.io/scopeweaver/ko/" />
-    <link rel="alternate" hreflang="zh-Hans" href="https://cskwork.github.io/scopeweaver/zh-Hans/" />
-    <link rel="alternate" hreflang="zh-Hant" href="https://cskwork.github.io/scopeweaver/zh-Hant/" />
-    <link rel="alternate" hreflang="ja" href="https://cskwork.github.io/scopeweaver/ja/" />
-    <link rel="alternate" hreflang="es" href="https://cskwork.github.io/scopeweaver/es/" />
-    <link rel="alternate" hreflang="x-default" href="https://cskwork.github.io/scopeweaver/" />
+    <link rel="alternate" hreflang="en" href="../" />
+    <link rel="alternate" hreflang="ko" href="../ko/" />
+    <link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/" />
+    <link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/" />
+    <link rel="alternate" hreflang="ja" href="../ja/" />
+    <link rel="alternate" hreflang="es" href="../es/" />
+    <link rel="alternate" hreflang="x-default" href="../" />
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="ScopeWeaver" />
+    <meta property="og:site_name" content="APTEX" />
     <meta
       property="og:title"
-      content="ScopeWeaver — 自行代管的多代理程式安全研究控制台"
+      content="APTEX — 自行代管的多代理程式安全研究控制台"
     />
     <meta
       property="og:description"
       content="在同一自行代管的控制台中協調目標規劃、自主代理程式、資產範圍、覆蓋率與發現記錄，僅供本機隔離研究。"
     />
-    <meta property="og:url" content="https://cskwork.github.io/scopeweaver/zh-Hant/" />
-    <meta property="og:image" content="https://cskwork.github.io/scopeweaver/assets/img/og-en.jpg" />
+    <meta property="og:image" content="https://raw.githubusercontent.com/afterglow-labs/APTEX/main/web/public/logo.png" />
     <meta property="og:locale" content="zh_TW" />
     <meta property="og:locale:alternate" content="ko_KR" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -48,9 +46,9 @@
 
     <header class="site-header">
       <div class="wrap site-header__inner">
-        <a class="brand" href=".././" aria-label="ScopeWeaver 首頁">
-          <img src="../assets/img/scopeweaver.svg" alt="" width="30" height="30" />
-          ScopeWeaver
+        <a class="brand" href=".././" aria-label="APTEX 首頁">
+          <img src="../favicon.svg" alt="" width="30" height="30" />
+          APTEX
         </a>
 
         <button
@@ -87,7 +85,7 @@
           </details>
           <a
             class="ghlink"
-            href="https://github.com/cskwork/scopeweaver"
+            href="https://github.com/afterglow-labs/APTEX"
             rel="noopener"
           >
             <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -106,16 +104,16 @@
           <div class="hero__lede">
             <h1>自行代管的控制台，協調<span class="accent">多代理程式安全探索</span>.
             </h1>
-            <p class="hero__offer">ScopeWeaver 在同一審查介面中協調目標規劃、自主代理程式、資產範圍、覆蓋率與已記錄的發現；在您自己的電腦上執行，僅適用於本機隔離的實驗室目標。</p>
+            <p class="hero__offer">APTEX 在同一審查介面中協調目標規劃、自主代理程式、資產範圍、覆蓋率與已記錄的發現；在您自己的電腦上執行，僅適用於本機隔離的實驗室目標。</p>
             <div class="hero__actions">
               <a
                 class="btn btn--primary"
-                href="https://github.com/cskwork/scopeweaver/releases/tag/v0.1.0"
+                href="https://github.com/afterglow-labs/APTEX/releases"
                 rel="noopener"
               >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" />
-                </svg>下載 v0.1.0</a>
+                </svg> 下載用戶端</a>
               <a class="btn btn--ghost" href="#install">設定指南</a>
             </div>
             <p class="hero__stack">
@@ -154,7 +152,7 @@
         <div class="wrap">
           <div class="section__head">
             <h2 id="walk-h">透過實際畫面走完一項任務</h2>
-            <p>ScopeWeaver 將<em>目標是什麼</em>與<em>已測試到哪裡</em>分為兩張相連的圖：共用資產圖及各任務的探索圖。選取畫面，即可查看各階段的位置。</p>
+            <p>APTEX 將<em>目標是什麼</em>與<em>已測試到哪裡</em>分為兩張相連的圖：共用資產圖及各任務的探索圖。選取畫面，即可查看各階段的位置。</p>
           </div>
 
           <div class="walk">
@@ -246,13 +244,13 @@
         <div class="wrap">
           <div class="section__head">
             <h2 id="bridge-h">透過程式開發代理程式操作</h2>
-            <p>本機配接器讓 Claude Code、Codex 與 Pi 透過 ScopeWeaver 自身的已驗證 API，建立任務並讀取進度、覆蓋率與發現。</p>
+            <p>本機配接器讓 Claude Code、Codex 與 Pi 透過 APTEX 自身的已驗證 API，建立任務並讀取進度、覆蓋率與發現。</p>
           </div>
 
           <div class="bridge">
             <div class="bridge__body">
               <p class="agent-line">
-                <strong>這是控制介面，並不取代內部代理程式。</strong>配接器保留 ScopeWeaver 內部規劃器、工作代理程式與模型設定，也不會將程式開發代理程式訂閱轉換為模型 API 金鑰。預設允許讀取；建立任務與暫停／繼續需選擇性啟用 <code>SCOPEWEAVER_ALLOW_WRITES=true</code>.
+                <strong>這是控制介面，並不取代內部代理程式。</strong>配接器保留 APTEX 內部規劃器、工作代理程式與模型設定，也不會將程式開發代理程式訂閱轉換為模型 API 金鑰。預設允許讀取；建立任務與暫停／繼續需選擇性啟用 <code>APTEX_ALLOW_WRITES=true</code>.
               </p>
 
               <div class="agent-tabs" role="tablist" aria-label="程式開發代理程式">
@@ -267,8 +265,8 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 012-2h10" /></svg>
                     <span class="copy-btn__text">複製</span>
                   </button>
-                  <code id="code-claude"><span class="tok-cmd">claude</span> mcp add <span class="tok-flag">--transport</span> stdio scopeweaver \
-  -- node /absolute/path/scopeweaver/adapters/agent/src/mcp.js</code>
+                  <code id="code-claude"><span class="tok-cmd">claude</span> mcp add <span class="tok-flag">--transport</span> stdio aptex \
+  -- node /absolute/path/aptex/adapters/agent/src/mcp.js</code>
                 </div>
               </div>
 
@@ -278,8 +276,8 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 012-2h10" /></svg>
                     <span class="copy-btn__text">複製</span>
                   </button>
-                  <code id="code-codex"><span class="tok-cmd">codex</span> mcp add scopeweaver \
-  -- node /absolute/path/scopeweaver/adapters/agent/src/mcp.js</code>
+                  <code id="code-codex"><span class="tok-cmd">codex</span> mcp add aptex \
+  -- node /absolute/path/aptex/adapters/agent/src/mcp.js</code>
                 </div>
               </div>
 
@@ -289,7 +287,7 @@
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 012-2h10" /></svg>
                     <span class="copy-btn__text">複製</span>
                   </button>
-                  <code id="code-pi"><span class="tok-cmd">pi</span> <span class="tok-flag">-e</span> /absolute/path/scopeweaver/adapters/agent/pi-extension.js</code>
+                  <code id="code-pi"><span class="tok-cmd">pi</span> <span class="tok-flag">-e</span> /absolute/path/aptex/adapters/agent/pi-extension.js</code>
                 </div>
               </div>
 
@@ -330,7 +328,7 @@
         <div class="wrap install">
           <div class="section__head">
             <h2 id="install-h">安裝並在本機執行</h2>
-            <p>ScopeWeaver 由您自行代管，在您的電腦上執行。選擇安裝方式，然後開啟 <code>http://localhost:8787</code>；首次造訪會進入 <code>/setup</code> 以設定管理員密碼。</p>
+            <p>APTEX 由您自行代管，在您的電腦上執行。選擇安裝方式，然後開啟 <code>http://localhost:8787</code>；首次造訪會進入 <code>/setup</code> 以設定管理員密碼。</p>
           </div>
 
           <div class="paths">
@@ -343,8 +341,8 @@
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 012-2h10" /></svg>
                   <span class="copy-btn__text">複製</span>
                 </button>
-                <code id="inst-script"><span class="tok-cmd">git</span> clone https://github.com/cskwork/scopeweaver.git
-<span class="tok-cmd">cd</span> scopeweaver
+                <code id="inst-script"><span class="tok-cmd">git</span> clone https://github.com/afterglow-labs/APTEX.git
+<span class="tok-cmd">cd</span> APTEX
 <span class="tok-cmd">./install.sh</span></code>
               </div>
             </article>
@@ -364,30 +362,13 @@
             </article>
 
             <article class="path">
-              <span class="path__tag">預先建置</span>
-              <h3>發行封存檔</h3>
-              <p>下載平台封存檔，填寫資料庫連線設定，再透過監督指令碼啟動。</p>
-              <div class="code-light">
-                <button class="copy-btn" type="button" data-copy-target="#inst-bin" aria-label="複製">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V5a2 2 0 012-2h10" /></svg>
-                  <span class="copy-btn__text">複製</span>
-                </button>
-                <code id="inst-bin"><span class="tok-cmd">cp</span> config.example.json config.json
-<span class="tok-cmd">./start.sh</span></code>
-              </div>
-              <div class="archive" aria-label="發行封存檔">
-                <span class="chip">linux amd64</span>
-                <span class="chip">linux arm64</span>
-                <span class="chip">macos amd64</span>
-                <span class="chip">macos arm64</span>
-                <span class="chip">windows amd64</span>
-                <span class="chip">GHCR Docker 映像檔</span>
-              </div>
+              <h3>原生用戶端</h3>
+              <p>將 Mac、iPhone 或 iPad 連接到 APTEX 伺服器。</p>
+              <p><a href="https://github.com/afterglow-labs/APTEX/tree/main/clients/macos">macOS</a> · <a href="https://github.com/afterglow-labs/APTEX/tree/main/clients/ios">iPhone / iPad</a></p>
             </article>
           </div>
 
-          <p class="hero__stack" style="margin-top:1.75rem">每個封存檔均包含內嵌網頁介面、監督指令碼、技能、設定範例與代理程式配接器。<a href="https://github.com/cskwork/scopeweaver/releases/tag/v0.1.0" rel="noopener">查看 v0.1.0 與 SHA256SUMS →</a>
-          </p>
+          <p class="hero__stack"><a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/standalone-client.md">用戶端設定指南</a></p>
         </div>
       </section>
 
@@ -396,7 +377,7 @@
         <div class="wrap">
           <div class="section__head">
             <h2 id="req-h">事前需求</h2>
-            <p>ScopeWeaver 提供應用程式；資料庫與模型供應商由您準備。</p>
+            <p>APTEX 提供應用程式；資料庫與模型供應商由您準備。</p>
           </div>
           <div class="req-grid">
             <div class="req">
@@ -419,7 +400,7 @@
             <div class="req">
               <h3>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2" /><path d="M8 20h8M12 18v2" /></svg>本機實驗室目標</h3>
-              <p>僅能用於您擁有且隔離執行的系統。ScopeWeaver 適用於本機隔離研究，禁止線上測試。</p>
+              <p>僅能用於您擁有且隔離執行的系統。APTEX 適用於本機隔離研究，禁止線上測試。</p>
             </div>
           </div>
         </div>
@@ -439,7 +420,7 @@
               <li><strong>不宣稱可供正式環境使用或具備已驗證的成效。</strong>本專案不宣稱已具備正式環境滲透測試就緒程度，也不宣稱安全結果經獨立驗證。</li>
               <li><strong>未驗證的執行環境。</strong>尚未驗證 Docker 映像檔與 Windows 批次檔的實際執行。封裝測試資料不代表真實 Windows 執行環境測試。</li>
               <li><strong>相依套件仍需改善。</strong>針對工具的更新未解決所有稽核問題。目前稽核指令與剩餘限制請見驗證說明。</li>
-              <li><strong>配接器測試使用本機測試資料。</strong>測試僅證明本機請求／回應契約；尚未獨立驗證程式開發代理程式至供應商的實際執行。詳見 <a href="https://github.com/cskwork/scopeweaver/blob/main/docs/zh-Hant/VERIFICATION.md" rel="noopener">驗證詳情</a>.</li>
+              <li><strong>配接器測試使用本機測試資料。</strong>測試僅證明本機請求／回應契約；尚未獨立驗證程式開發代理程式至供應商的實際執行。詳見 <a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/zh-Hant/VERIFICATION.md" rel="noopener">驗證詳情</a>.</li>
             </ul>
 
             <div>
@@ -452,9 +433,9 @@
 
               <div class="aside-card">
                 <h3>來源與致謝</h3>
-                <p>ScopeWeaver 為 <a href="https://github.com/Autumn-27/ARTEX" rel="noopener">ARTEX</a> 的獨立衍生專案，基於上游提交 <code>160fe13</code>，依 AGPL-3.0 授權。代理程式能力採用 <a href="https://github.com/Autumn-27/norma" rel="noopener">norma</a> SDK；資產同步來自 <a href="https://github.com/Autumn-27/ScopeSentry" rel="noopener">ScopeSentry</a>.
+                <p>APTEX 以 ScopeWeaver 為基礎，整合了另外四個 ARTEX 分支的功能。 APTEX 為 <a href="https://github.com/Autumn-27/ARTEX" rel="noopener">ARTEX</a> 的獨立衍生專案，基於上游提交 <code>160fe13</code>，依 AGPL-3.0 授權。代理程式能力採用 <a href="https://github.com/Autumn-27/norma" rel="noopener">norma</a> SDK；資產同步來自 <a href="https://github.com/Autumn-27/ScopeSentry" rel="noopener">ScopeSentry</a>.
                 </p>
-                <p class="credits">畫面展示隨附的虛構示範資料，並清楚標示為示範，並非真實目標掃描。標題字型為自行代管的 Schibsted Grotesk 與 JetBrains Mono（SIL Open Font License）。韓文使用讀者系統的韓文字型。</p>
+                <p class="credits">歷史介面截圖取自 ScopeWeaver，使用虛構的示範資料。 畫面展示隨附的虛構示範資料，並清楚標示為示範，並非真實目標掃描。標題字型為自行代管的 Schibsted Grotesk 與 JetBrains Mono（SIL Open Font License）。韓文使用讀者系統的韓文字型。</p>
               </div>
             </div>
           </div>
@@ -465,21 +446,21 @@
     <footer class="site-footer">
       <div class="wrap">
         <div class="footer-top">
-          <a class="brand" href=".././" aria-label="ScopeWeaver 首頁">
-            <img src="../assets/img/scopeweaver.svg" alt="" width="30" height="30" />
-            ScopeWeaver
+          <a class="brand" href=".././" aria-label="APTEX 首頁">
+            <img src="../favicon.svg" alt="" width="30" height="30" />
+            APTEX
           </a>
           <nav class="footer-links" aria-label="頁尾">
-            <a href="https://github.com/cskwork/scopeweaver" rel="noopener">GitHub</a>
-            <a href="https://github.com/cskwork/scopeweaver/releases/tag/v0.1.0" rel="noopener">版本 v0.1.0</a>
-            <a href="https://github.com/cskwork/scopeweaver/tree/main/docs" rel="noopener">文件</a>
-            <a href="https://github.com/cskwork/scopeweaver/blob/main/docs/zh-Hant/agent-adapter.md" rel="noopener">代理程式配接器</a>
-            <a href="https://github.com/cskwork/scopeweaver/blob/main/docs/zh-Hant/PROVENANCE.md" rel="noopener">來源</a>
-            <a href="https://github.com/cskwork/scopeweaver/blob/main/docs/zh-Hant/VERIFICATION.md" rel="noopener">驗證</a>
+            <a href="https://github.com/afterglow-labs/APTEX" rel="noopener">GitHub</a>
+            <a href="https://github.com/afterglow-labs/APTEX/releases" rel="noopener">發行版本</a>
+            <a href="https://github.com/afterglow-labs/APTEX/tree/main/docs" rel="noopener">文件</a>
+            <a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/zh-Hant/agent-adapter.md" rel="noopener">代理程式配接器</a>
+            <a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/zh-Hant/PROVENANCE.md" rel="noopener">來源</a>
+            <a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/zh-Hant/VERIFICATION.md" rel="noopener">驗證</a>
           </nav>
         </div>
         <div class="footer-bottom">
-          <p>ScopeWeaver 衍生自 ARTEX，依 AGPL-3.0 授權。透過網路代管的修改版本必須公開原始碼。僅限本機隔離學習與驗證。</p>
+          <p>APTEX 衍生自 ARTEX，依 AGPL-3.0 授權。透過網路代管的修改版本必須公開原始碼。僅限本機隔離學習與驗證。</p>
           <p>本靜態頁面僅供介紹，不提供即時掃描或對話服務。</p>
         </div>
       </div>

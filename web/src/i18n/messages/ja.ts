@@ -422,6 +422,7 @@ const interfaceMessages: Record<keyof typeof interfaceSource, string> = {
   m0095: "エージェントが実行中です",
   m0096: "実行中",
   m0097: "会話「{p0}」を管理",
+  openChatUploads: "アップロードフォルダーを開く",
   m0098: "名前を変更",
   m0099: "固定を解除",
   m0100: "固定",

@@ -19,6 +19,29 @@ func chatContextSnapshotFixture() chatstate.ContextView {
 	}
 }
 
+func TestChatContextAttributionKeyMigration(t *testing.T) {
+	var view chatstate.ContextView
+	legacy := []byte(`{"_scopeweaver_context_attribution":{"source":"older"}}`)
+	if err := decodeChatContextRequestJSON(legacy, &view); err != nil || string(view.Attribution) != `{"source":"older"}` {
+		t.Fatalf("read legacy attribution: %s, %v", view.Attribution, err)
+	}
+	both := []byte(`{"_scopeweaver_context_attribution":{"source":"older"},"_aptex_context_attribution":{"source":"newer"}}`)
+	if err := decodeChatContextRequestJSON(both, &view); err != nil || string(view.Attribution) != `{"source":"newer"}` {
+		t.Fatalf("read current attribution: %s, %v", view.Attribution, err)
+	}
+	stored, err := chatContextRequestJSON(view)
+	if err != nil {
+		t.Fatal(err)
+	}
+	var fields map[string]json.RawMessage
+	if err := json.Unmarshal(stored, &fields); err != nil {
+		t.Fatal(err)
+	}
+	if fields["_scopeweaver_context_attribution"] != nil || string(fields["_aptex_context_attribution"]) != `{"source":"newer"}` {
+		t.Fatalf("unexpected stored attribution in %s", stored)
+	}
+}
+
 func assertChatContextSnapshot(t *testing.T, got, want chatstate.ContextView) {
 	t.Helper()
 	var gotAttribution, wantAttribution any

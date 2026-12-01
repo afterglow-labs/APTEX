@@ -9,6 +9,8 @@ The product goal is one application with the useful capabilities from ScopeWeave
 | Persistent browser sessions, operator control, screenshots and image compaction | Integrated | Browser tests need Playwright and an executable app. |
 | Authenticated browser traffic extension | Integrated in `634e705` | Full browser capture test remains. |
 | Workflow canvas, manual/interval/daily schedules and five agent workflow tools | Integrated | The saved-prompt runner reports unavailable agents instead of a false success. |
+| Open a chat's uploads in Workspace | Integrated from the browser-chat fork's folder navigation | The chat menu opens the same directory used by chat attachments. |
+| Task duration from first run | Integrated from Artex-on-ChatGPT | Frontend tests cover running, paused, completed and older tasks. |
 | Task-backed red, purple, and blue workflows | 29 authored procedures, persisted task phases and scope, 40 bundled playbooks | Live execution requires a configured model and applicable target/tool dependencies. BBOT, REA MCP, and Windows lab execution are external prerequisites. |
 | Operator questions, encrypted test accounts, task outcomes, lessons, skill gaps | Integrated | End-to-end task tests need the full app. |
 | Deep Hunter follow-up waves, cross-task hints, campaign branches, hunt board, business map, attack chains and verification, stall watchdog | Integrated | Database and lifecycle tests need PostgreSQL. Chain composition is operator-started and verification is a separate task. |

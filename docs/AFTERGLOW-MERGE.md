@@ -189,3 +189,19 @@ delivery, `APTEX_1.2.0_3_20261113-011855_d65625fb.ipa`. Both builds use
 `clients/ios/APTEX/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png`.
 The Mac packager generates the required icon sizes from that PNG and retains
 the 1024-pixel original in the icon set.
+
+## Chat uploads and task timing
+
+APTEX adapts folder navigation from `artex-browser-chat` at `13fabbb`.
+The chat menu opens the conversation's existing `sessions/conv-<id>/uploads`
+folder in Workspace. Its first use creates the directory through the existing
+authenticated workspace API. The same directory holds chat attachments and
+files placed there by the operator.
+
+The task list uses the elapsed-time calculation from `Artex-on-ChatGPT` at
+`afcd6ca`. APTEX exposes the first run timestamp already recorded by its task
+lifecycle. Older tasks without that timestamp use their creation time.
+Both forks use AGPL-3.0. Verification included the Go suite with disposable
+PostgreSQL, 104 web tests, and the static web build. In a Chromium test with
+local fixture responses, the chat menu opened the matching folder and displayed
+its test file.

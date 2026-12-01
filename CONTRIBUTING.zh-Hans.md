@@ -1,3 +1,12 @@
+# 参与 APTEX 开发
+
+保留组件的版权声明，并在集成记录中注明移植功能的来源。发布使用 main 分支。服务器测试应使用可丢弃的数据库。
+
+[当前贡献指南](CONTRIBUTING.md) · [集成记录与来源](docs/AFTERGLOW-MERGE.md)
+
+<details>
+<summary>ScopeWeaver 历史贡献流程</summary>
+
 [English](CONTRIBUTING.md) · [한국어](CONTRIBUTING.ko.md) · 简体中文 · [繁體中文](CONTRIBUTING.zh-Hant.md) · [日本語](CONTRIBUTING.ja.md) · [Español](CONTRIBUTING.es.md)
 
 <a id="contributing-to-scopeweaver"></a>
@@ -94,3 +103,5 @@ SCOPEWEAVER_URL=http://127.0.0.1:8787 ARTEX_PG_DSN=postgres://.../scopeweaver_te
 3. **每个 PR 合并前，维护者均须进行最终人工检查。** 未经检查不得合并。
 
 版本由维护者在合并前后完成完整端对端测试后发布。
+
+</details>

@@ -25,7 +25,7 @@ class AptexLauncherTests(unittest.TestCase):
         for name in ("docker-compose.yml", "docker-compose.host-model.yml", ".env.example"):
             (self.repo / name).write_text("")
         (self.repo / "web" / "public").mkdir(parents=True)
-        (self.repo / "web" / "public" / "afterglow.svg").write_text("<svg/>")
+        (self.repo / "web" / "public" / "logo.png").touch()
         root_patch = patch.object(aptex, "ROOT", self.repo)
         home_patch = patch.object(Path, "home", return_value=self.home)
         root_patch.start()

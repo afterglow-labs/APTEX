@@ -1,3 +1,12 @@
+# APTEX by Afterglow Labs
+
+APTEX reúne en una aplicación independiente la base de ScopeWeaver y las funciones seleccionadas de cuatro variantes de ARTEX. El servidor administra sus propias cuentas y datos. Los clientes para macOS, iPhone y iPad se conectan al mismo servidor.
+
+[Guía de APTEX](README.md) · [Clientes y archivos del chat](docs/standalone-client.md) · [Integración y procedencia](docs/AFTERGLOW-MERGE.md)
+
+<details>
+<summary>Manual histórico de ScopeWeaver</summary>
+
 <div align="center">
 
 # ScopeWeaver
@@ -734,3 +743,5 @@ colaboradores no responden por pérdidas directas o indirectas, pérdida de dato
 derivados del uso de esta herramienta, tanto si fue adecuado como si no. **Al descargar,
 instalar o usar este proyecto, confirmas que has leído, comprendido y aceptado todos los
 términos anteriores.**
+
+</details>

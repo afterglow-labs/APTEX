@@ -24,7 +24,7 @@ Reads are enabled by default. To enable task creation and pause/resume, explicit
 Use an absolute path to this checkout. Claude Code starts the adapter and inherits its environment:
 
 ```sh
-claude mcp add --transport stdio aptex -- node /absolute/path/scopeweaver/adapters/agent/src/mcp.js
+claude mcp add --transport stdio aptex -- node /absolute/path/APTEX/adapters/agent/src/mcp.js
 ```
 
 Verify with `claude mcp list`, then use `/mcp` in Claude Code to inspect its tools. [Claude Code MCP documentation](https://code.claude.com/docs/en/mcp).
@@ -32,7 +32,7 @@ Verify with `claude mcp list`, then use `/mcp` in Claude Code to inspect its too
 ### Codex
 
 ```sh
-codex mcp add aptex -- node /absolute/path/scopeweaver/adapters/agent/src/mcp.js
+codex mcp add aptex -- node /absolute/path/APTEX/adapters/agent/src/mcp.js
 ```
 
 Verify with `codex mcp list` and `/mcp`. For explicit environment forwarding in a project/user configuration:
@@ -40,7 +40,7 @@ Verify with `codex mcp list` and `/mcp`. For explicit environment forwarding in 
 ```toml
 [mcp_servers.aptex]
 command = "node"
-args = ["/absolute/path/scopeweaver/adapters/agent/src/mcp.js"]
+args = ["/absolute/path/APTEX/adapters/agent/src/mcp.js"]
 env_vars = ["APTEX_URL", "APTEX_TOKEN", "APTEX_PASSWORD", "AFTERGLOW_ADMIN_USERNAME", "APTEX_LANGUAGE", "APTEX_ALLOW_WRITES"]
 ```
 
@@ -49,7 +49,7 @@ Use the credential variable that you set; omit unused entries. [Official OpenAI 
 ### Pi
 
 ```sh
-pi -e /absolute/path/scopeweaver/adapters/agent/pi-extension.js
+pi -e /absolute/path/APTEX/adapters/agent/pi-extension.js
 ```
 
 The extension registers native Pi tools and uses the same environment variables. It does not require a Pi MCP plugin. It imports no Pi package namespace, so it follows the public `registerTool` interface across Pi package renames. The adapter package also declares `pi.extensions` for Pi's package loader. [Pi extensions](https://github.com/earendil-works/pi/tree/main/packages/coding-agent).
@@ -99,7 +99,7 @@ From the repository root, after creating a **fresh disposable** database named `
 
 ```sh
 APTEX_ADAPTER_E2E=1 \
-ARTEX_TEST_DSN='postgres://user:password@127.0.0.1:5432/scopeweaver_adapter_e2e?sslmode=disable' \
+ARTEX_TEST_DSN='postgres://user:password@127.0.0.1:5432/aptex_adapter_e2e?sslmode=disable' \
 go test ./server -run '^TestAgentAdapterE2E$' -count=1 -v
 ```
 

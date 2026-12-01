@@ -43,10 +43,11 @@ type TaskDTO struct {
 	Goal               string             `json:"goal"`
 	Status             string             `json:"status"` // created | running | paused | done | failed
 	CreatedAt          string             `json:"created_at"`
-	CreatedUnix        int64              `json:"created_unix"`       // created_at as unix seconds (for run-duration calc)
-	CompletedAt        string             `json:"completed_at"`       // RFC3339 finish time (done/failed); "" if unfinished
-	CompletedUnix      int64              `json:"completed_unix"`     // completed_at as unix seconds (0 if unfinished)
-	LastActivity       int64              `json:"last_activity_unix"` // unix seconds of the last activity (0 if none)
+	CreatedUnix        int64              `json:"created_unix"`             // created_at as unix seconds (for run-duration calc)
+	FirstRunUnix       int64              `json:"first_run_unix,omitempty"` // first actual start, absent on older records
+	CompletedAt        string             `json:"completed_at"`             // RFC3339 finish time (done/failed); "" if unfinished
+	CompletedUnix      int64              `json:"completed_unix"`           // completed_at as unix seconds (0 if unfinished)
+	LastActivity       int64              `json:"last_activity_unix"`       // unix seconds of the last activity (0 if none)
 	Paused             bool               `json:"paused"`
 	Queued             bool               `json:"queued"`
 	Tokens             TokenTotalDTO      `json:"tokens"` // whole-task token consumption
@@ -124,6 +125,7 @@ func taskDTO(t *Task, status string) TaskDTO {
 		Status:             status,
 		CreatedAt:          rfc3339(time.Unix(t.CreatedAt, 0)),
 		CreatedUnix:        t.CreatedAt,
+		FirstRunUnix:       lifecycle.FirstRunAt,
 		CompletedAt:        completedRFC(lifecycle.CompletedAt),
 		CompletedUnix:      lifecycle.CompletedAt,
 		Paused:             lifecycle.Paused,

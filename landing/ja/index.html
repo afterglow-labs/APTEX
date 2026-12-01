@@ -4,23 +4,21 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>ScopeWeaver — 複数エージェントによるセキュリティ研究のセルフホスト型コンソール</title>
-<meta content="ScopeWeaver は、ローカルの隔離されたセキュリティ研究向けに、目標の計画、自律エージェント、資産のスコープ、カバレッジ、記録した検出事項を連携させるセルフホスト型コンソールです。Go バックエンド、埋め込み Next.js、PostgreSQL。ARTEX の派生物、AGPL-3.0。" name="description"/>
-<link href="https://cskwork.github.io/scopeweaver/ja/" rel="canonical"/>
-<link rel="alternate" hreflang="en" href="https://cskwork.github.io/scopeweaver/"/>
-<link rel="alternate" hreflang="ko" href="https://cskwork.github.io/scopeweaver/ko/"/>
-<link rel="alternate" hreflang="zh-Hans" href="https://cskwork.github.io/scopeweaver/zh-Hans/"/>
-<link rel="alternate" hreflang="zh-Hant" href="https://cskwork.github.io/scopeweaver/zh-Hant/"/>
-<link rel="alternate" hreflang="ja" href="https://cskwork.github.io/scopeweaver/ja/"/>
-<link rel="alternate" hreflang="es" href="https://cskwork.github.io/scopeweaver/es/"/>
-<link rel="alternate" hreflang="x-default" href="https://cskwork.github.io/scopeweaver/"/>
+<title>APTEX — 複数エージェントによるセキュリティ研究のセルフホスト型コンソール</title>
+<meta content="APTEX は、ローカルの隔離されたセキュリティ研究向けに、目標の計画、自律エージェント、資産のスコープ、カバレッジ、記録した検出事項を連携させるセルフホスト型コンソールです。Go バックエンド、埋め込み Next.js、PostgreSQL。ARTEX の派生物、AGPL-3.0。" name="description"/>
+<link rel="alternate" hreflang="en" href="../"/>
+<link rel="alternate" hreflang="ko" href="../ko/"/>
+<link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/"/>
+<link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/"/>
+<link rel="alternate" hreflang="ja" href="../ja/"/>
+<link rel="alternate" hreflang="es" href="../es/"/>
+<link rel="alternate" hreflang="x-default" href="../"/>
 <link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
 <meta content="website" property="og:type"/>
-<meta content="ScopeWeaver" property="og:site_name"/>
-<meta content="ScopeWeaver — 複数エージェントによるセキュリティ研究のセルフホスト型コンソール" property="og:title"/>
+<meta content="APTEX" property="og:site_name"/>
+<meta content="APTEX — 複数エージェントによるセキュリティ研究のセルフホスト型コンソール" property="og:title"/>
 <meta content="ローカルの隔離された研究向けに、目標の計画、自律エージェント、資産のスコープ、カバレッジ、検出事項を 1 つのセルフホスト型コンソールで連携させます。" property="og:description"/>
-<meta content="https://cskwork.github.io/scopeweaver/ja/" property="og:url"/>
-<meta content="https://cskwork.github.io/scopeweaver/assets/img/og-en.jpg" property="og:image"/>
+<meta content="https://raw.githubusercontent.com/afterglow-labs/APTEX/main/web/public/logo.png" property="og:image"/>
 <meta content="ja_JP" property="og:locale"/>
 <meta content="en_US" property="og:locale:alternate"/>
 <meta content="summary_large_image" name="twitter:card"/>
@@ -31,9 +29,9 @@
 <a class="skip-link" href="#main">本文に移動</a>
 <header class="site-header">
 <div class="wrap site-header__inner">
-<a aria-label="ScopeWeaver のホーム" class="brand" href="../">
-<img alt="" height="30" src="../assets/img/scopeweaver.svg" width="30"/>
-          ScopeWeaver
+<a aria-label="APTEX のホーム" class="brand" href="../">
+<img alt="" height="30" src="../favicon.svg" width="30"/>
+          APTEX
         </a>
 <button aria-controls="primary-nav" aria-expanded="false" aria-label="メニュー" class="nav-toggle" type="button">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
@@ -52,7 +50,7 @@
 <summary aria-label="言語">JA</summary>
 <div class="language-options"><a href="../" hreflang="en" lang="en">English</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a><a href="../zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><span aria-current="true" hreflang="ja" lang="ja">日本語</span><a href="../es/" hreflang="es" lang="es">Español</a></div>
 </details>
-<a class="ghlink" href="https://github.com/cskwork/scopeweaver" rel="noopener">
+<a class="ghlink" href="https://github.com/afterglow-labs/APTEX" rel="noopener">
 <svg aria-hidden="true" fill="currentColor" viewbox="0 0 16 16">
 <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"></path>
 </svg>
@@ -71,15 +69,13 @@
               <span class="accent">複数エージェントによるセキュリティ探索を</span>を利用します。
             </h1>
 <p class="hero__offer">
-              ScopeWeaver は、目標の計画、自律エージェント、資産のスコープ、カバレッジ、記録した検出事項を、1 つの審査画面で連携させます。自分のマシン上で、ローカルの隔離した実験対象に使う設計です。
+              APTEX は、目標の計画、自律エージェント、資産のスコープ、カバレッジ、記録した検出事項を、1 つの審査画面で連携させます。自分のマシン上で、ローカルの隔離した実験対象に使う設計です。
             </p>
 <div class="hero__actions">
-<a class="btn btn--primary" href="https://github.com/cskwork/scopeweaver/releases/tag/v0.1.0" rel="noopener">
+<a class="btn btn--primary" href="https://github.com/afterglow-labs/APTEX/releases" rel="noopener">
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
 <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"></path>
-</svg>
-                v0.1.0 をダウンロード
-              </a>
+</svg> クライアントをダウンロード</a>
 <a class="btn btn--ghost" href="#install">初期設定ガイド</a>
 </div>
 <p class="hero__stack">
@@ -113,7 +109,7 @@
 <div class="section__head">
 <h2 id="walk-h">実際の画面で、1 つのタスクの流れを見る</h2>
 <p>
-              ScopeWeaver は、 <em>対象が何か</em> と
+              APTEX は、 <em>対象が何か</em> と
               <em>どこまでテストしたか</em> を、共有の資産グラフとタスク別の探索グラフという、連携する 2 つのグラフに分けます。画面を選び、各段階の場所を確認してください。
             </p>
 </div>
@@ -201,7 +197,7 @@
 <div class="section__head">
 <h2 id="bridge-h">コーディングエージェントから操作</h2>
 <p>
-              ローカルのアダプターにより、Claude Code、Codex、Pi から、ScopeWeaver 自身の認証付き API を通じて、タスクを作成し、進捗、カバレッジ、検出事項を取得できます。
+              ローカルのアダプターにより、Claude Code、Codex、Pi から、APTEX 自身の認証付き API を通じて、タスクを作成し、進捗、カバレッジ、検出事項を取得できます。
             </p>
 </div>
 <div class="bridge">
@@ -209,7 +205,7 @@
 <p class="agent-line">
 <strong>操作用のインターフェースです。内部の仕組みはそのまま使います。</strong>
                 内部のプランナー、ワーカー、モデル設定を維持し、コーディングエージェントのサブスクリプションをモデル API キーへ変換しません。読み取りは既定で有効で、タスク作成と一時停止・再開は、次の設定で明示的に有効にします:
-                <code>SCOPEWEAVER_ALLOW_WRITES=true</code>を利用します。
+                <code>APTEX_ALLOW_WRITES=true</code>を利用します。
               </p>
 <div aria-label="コーディングエージェント" class="agent-tabs" role="tablist">
 <button aria-controls="ap-claude" aria-selected="true" class="agent-tab" id="at-claude" role="tab" tabindex="0">Claude Code</button>
@@ -222,8 +218,8 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="11" rx="2" width="11" x="9" y="9"></rect><path d="M5 15V5a2 2 0 012-2h10"></path></svg>
 <span class="copy-btn__text">コピー</span>
 </button>
-<code id="code-claude"><span class="tok-cmd">claude</span> mcp add <span class="tok-flag">--transport</span> stdio scopeweaver \
-  -- node /absolute/path/scopeweaver/adapters/agent/src/mcp.js</code>
+<code id="code-claude"><span class="tok-cmd">claude</span> mcp add <span class="tok-flag">--transport</span> stdio aptex \
+  -- node /absolute/path/aptex/adapters/agent/src/mcp.js</code>
 </div>
 </div>
 <div aria-labelledby="at-codex" class="agent-panel" hidden="" id="ap-codex" role="tabpanel" tabindex="0">
@@ -232,8 +228,8 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="11" rx="2" width="11" x="9" y="9"></rect><path d="M5 15V5a2 2 0 012-2h10"></path></svg>
 <span class="copy-btn__text">コピー</span>
 </button>
-<code id="code-codex"><span class="tok-cmd">codex</span> mcp add scopeweaver \
-  -- node /absolute/path/scopeweaver/adapters/agent/src/mcp.js</code>
+<code id="code-codex"><span class="tok-cmd">codex</span> mcp add aptex \
+  -- node /absolute/path/aptex/adapters/agent/src/mcp.js</code>
 </div>
 </div>
 <div aria-labelledby="at-pi" class="agent-panel" hidden="" id="ap-pi" role="tabpanel" tabindex="0">
@@ -242,7 +238,7 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="11" rx="2" width="11" x="9" y="9"></rect><path d="M5 15V5a2 2 0 012-2h10"></path></svg>
 <span class="copy-btn__text">コピー</span>
 </button>
-<code id="code-pi"><span class="tok-cmd">pi</span> <span class="tok-flag">-e</span> /absolute/path/scopeweaver/adapters/agent/pi-extension.js</code>
+<code id="code-pi"><span class="tok-cmd">pi</span> <span class="tok-flag">-e</span> /absolute/path/aptex/adapters/agent/pi-extension.js</code>
 </div>
 </div>
 <ul class="tool-list">
@@ -276,7 +272,7 @@
 <div class="section__head">
 <h2 id="install-h">ローカルにインストールして実行</h2>
 <p>
-              ScopeWeaver は自分のマシンでセルフホストします。方法を選び、 <code>http://localhost:8787</code> を開いてください。初回は <code>/setup</code> で管理者パスワードを設定します。
+              APTEX は自分のマシンでセルフホストします。方法を選び、 <code>http://localhost:8787</code> を開いてください。初回は <code>/setup</code> で管理者パスワードを設定します。
             </p>
 </div>
 <div class="paths">
@@ -289,8 +285,8 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="11" rx="2" width="11" x="9" y="9"></rect><path d="M5 15V5a2 2 0 012-2h10"></path></svg>
 <span class="copy-btn__text">コピー</span>
 </button>
-<code id="inst-script"><span class="tok-cmd">git</span> clone https://github.com/cskwork/scopeweaver.git
-<span class="tok-cmd">cd</span> scopeweaver
+<code id="inst-script"><span class="tok-cmd">git</span> clone https://github.com/afterglow-labs/APTEX.git
+<span class="tok-cmd">cd</span> APTEX
 <span class="tok-cmd">./install.sh</span></code>
 </div>
 </article>
@@ -308,31 +304,12 @@
 </div>
 </article>
 <article class="path">
-<span class="path__tag">ビルド済み</span>
-<h3>リリースアーカイブ</h3>
-<p>対応プラットフォームのアーカイブを取得し、DB の接続を設定して、監視スクリプトから起動します。</p>
-<div class="code-light">
-<button aria-label="コピー" class="copy-btn" data-copy-target="#inst-bin" type="button">
-<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="11" rx="2" width="11" x="9" y="9"></rect><path d="M5 15V5a2 2 0 012-2h10"></path></svg>
-<span class="copy-btn__text">コピー</span>
-</button>
-<code id="inst-bin"><span class="tok-cmd">cp</span> config.example.json config.json
-<span class="tok-cmd">./start.sh</span></code>
+              <h3>ネイティブクライアント</h3>
+              <p>Mac、iPhone、iPad を APTEX サーバーに接続できます。</p>
+              <p><a href="https://github.com/afterglow-labs/APTEX/tree/main/clients/macos">macOS</a> · <a href="https://github.com/afterglow-labs/APTEX/tree/main/clients/ios">iPhone / iPad</a></p>
+            </article>
 </div>
-<div aria-label="リリースアーカイブ" class="archive">
-<span class="chip">linux amd64</span>
-<span class="chip">linux arm64</span>
-<span class="chip">macos amd64</span>
-<span class="chip">macos arm64</span>
-<span class="chip">windows amd64</span>
-<span class="chip">GHCR の Docker イメージ</span>
-</div>
-</article>
-</div>
-<p class="hero__stack" style="margin-top:1.75rem">
-            すべてのアーカイブに、埋め込みウェブ画面、監視スクリプト、スキル、設定例、エージェントアダプターを同梱します。
-            <a href="https://github.com/cskwork/scopeweaver/releases/tag/v0.1.0" rel="noopener">v0.1.0 リリースと SHA256SUMS を確認 →</a>
-</p>
+<p class="hero__stack"><a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/standalone-client.md">クライアント設定ガイド</a></p>
 </div>
 </section>
 <!-- ============ REQUIREMENTS ============ -->
@@ -340,7 +317,7 @@
 <div class="wrap">
 <div class="section__head">
 <h2 id="req-h">最初に必要なもの</h2>
-<p>ScopeWeaver はアプリケーションを提供します。データベースとモデルプロバイダーは利用者が用意します。</p>
+<p>APTEX はアプリケーションを提供します。データベースとモデルプロバイダーは利用者が用意します。</p>
 </div>
 <div class="req-grid">
 <div class="req">
@@ -369,7 +346,7 @@
 <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="4"></rect><path d="M8 20h8M12 18v2"></path></svg>
                 ローカルの実験対象
               </h3>
-<p>自分が所有するシステムを隔離環境で使用してください。ScopeWeaver はオンラインのテストではなく、ローカルの隔離された研究用です。</p>
+<p>自分が所有するシステムを隔離環境で使用してください。APTEX はオンラインのテストではなく、ローカルの隔離された研究用です。</p>
 </div>
 </div>
 </div>
@@ -387,7 +364,7 @@
 <li><strong>本番運用や有効性は主張しません。</strong> 本番のペネトレーションテストへの準備や、独立して検証したセキュリティ成果を主張するものではありません。</li>
 <li><strong>未検証の実行環境。</strong> Docker イメージと Windows バッチの実行は未検証です。パッケージのテスト用ケースは、実際の Windows 実行を実証しません。</li>
 <li><strong>依存関係の対応が必要。</strong> 対象を絞ったツール更新で、監査指摘のすべてを解消したとは限りません。現在の監査コマンドと残る制限は検証記録を参照してください。</li>
-<li><strong>アダプターはローカルのテスト用実装で検証。</strong> ローカルの要求・応答の契約を証明するだけで、実際のコーディングエージェントとプロバイダー間の実行は独立検証していません。参照: <a href="https://github.com/cskwork/scopeweaver/blob/main/docs/ja/VERIFICATION.md" rel="noopener">検証の詳細</a>を利用します。</li>
+<li><strong>アダプターはローカルのテスト用実装で検証。</strong> ローカルの要求・応答の契約を証明するだけで、実際のコーディングエージェントとプロバイダー間の実行は独立検証していません。参照: <a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/ja/VERIFICATION.md" rel="noopener">検証の詳細</a>を利用します。</li>
 </ul>
 <div>
 <div class="aside-card">
@@ -402,7 +379,7 @@
 </div>
 <div class="aside-card">
 <h3>出典と謝辞</h3>
-<p>
+<p>APTEX は ScopeWeaver を基盤として、ほかの 4 つの ARTEX フォークを統合しています。
                   ScopeWeaver は、独立した派生物です。元のプロジェクト:
                   <a href="https://github.com/Autumn-27/ARTEX" rel="noopener">ARTEX</a>
                   。基となる上流コミット: <code>160fe13</code>。AGPL-3.0 に基づきます。エージェントの機能は
@@ -410,7 +387,7 @@
                   SDK、資産の同期は
                   <a href="https://github.com/Autumn-27/ScopeSentry" rel="noopener">ScopeSentry</a>を利用します。
                 </p>
-<p class="credits">
+<p class="credits">過去の ScopeWeaver の画面には架空のデモデータを使用しています。
                   画面は同梱の架空のデモデータで、実際の対象のスキャンではありません。表示字体はセルフホストの Schibsted Grotesk と JetBrains Mono（SIL Open Font License）です。韓国語は読者のシステムのハングル字体を使います。
                 </p>
 </div>
@@ -422,22 +399,22 @@
 <footer class="site-footer">
 <div class="wrap">
 <div class="footer-top">
-<a aria-label="ScopeWeaver のホーム" class="brand" href="../">
-<img alt="" height="30" src="../assets/img/scopeweaver.svg" width="30"/>
-            ScopeWeaver
+<a aria-label="APTEX のホーム" class="brand" href="../">
+<img alt="" height="30" src="../favicon.svg" width="30"/>
+            APTEX
           </a>
 <nav aria-label="フッター" class="footer-links">
-<a href="https://github.com/cskwork/scopeweaver" rel="noopener">GitHub</a>
-<a href="https://github.com/cskwork/scopeweaver/releases/tag/v0.1.0" rel="noopener">v0.1.0 リリース</a>
-<a href="https://github.com/cskwork/scopeweaver/tree/main/docs" rel="noopener">ドキュメント</a>
-<a href="https://github.com/cskwork/scopeweaver/blob/main/docs/ja/agent-adapter.md" rel="noopener">エージェントアダプター</a>
-<a href="https://github.com/cskwork/scopeweaver/blob/main/docs/ja/PROVENANCE.md" rel="noopener">出典</a>
-<a href="https://github.com/cskwork/scopeweaver/blob/main/docs/ja/VERIFICATION.md" rel="noopener">検証</a>
+<a href="https://github.com/afterglow-labs/APTEX" rel="noopener">GitHub</a>
+<a href="https://github.com/afterglow-labs/APTEX/releases" rel="noopener">リリース</a>
+<a href="https://github.com/afterglow-labs/APTEX/tree/main/docs" rel="noopener">ドキュメント</a>
+<a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/ja/agent-adapter.md" rel="noopener">エージェントアダプター</a>
+<a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/ja/PROVENANCE.md" rel="noopener">出典</a>
+<a href="https://github.com/afterglow-labs/APTEX/blob/main/docs/ja/VERIFICATION.md" rel="noopener">検証</a>
 </nav>
 </div>
 <div class="footer-bottom">
 <p>
-            ScopeWeaver は AGPL-3.0 に基づく ARTEX の派生物です。ネットワークで提供する変更版は、ソースを公開する必要があります。ローカルの隔離された学習・検証にのみ使用してください。
+            APTEX は AGPL-3.0 に基づく ARTEX の派生物です。ネットワークで提供する変更版は、ソースを公開する必要があります。ローカルの隔離された学習・検証にのみ使用してください。
           </p>
 <p>この静的ページは紹介用です。実際のスキャンやチャットのサービスではありません。</p>
 </div>

@@ -414,6 +414,7 @@ const interfaceMessages: Record<keyof typeof interfaceSource, string> = {
   m0095: "Agent 正在執行",
   m0096: "執行中",
   m0097: "管理對話“{p0}”",
+  openChatUploads: "開啟上傳資料夾",
   m0098: "重新命名",
   m0099: "取消置頂",
   m0100: "置頂",

@@ -98,7 +98,8 @@ export default function WorkspacePage() {
   );
 
   React.useEffect(() => {
-    load("");
+    const folder = new URLSearchParams(window.location.search).get("path") ?? "";
+    load(/^sessions\/conv-[1-9]\d*\/uploads$/.test(folder) ? folder : "");
   }, [load]);
 
   const crumbs = React.useMemo(() => {

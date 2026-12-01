@@ -1,3 +1,12 @@
+# APTEX 기여 안내
+
+각 구성 요소의 저작권 표시를 유지하고 이식한 기능의 출처를 통합 기록에 남기세요. 배포 브랜치는 main입니다. 서버 테스트에는 폐기 가능한 데이터베이스를 사용하세요.
+
+[현재 기여 절차](CONTRIBUTING.md) · [통합 기록과 출처](docs/AFTERGLOW-MERGE.md)
+
+<details>
+<summary>ScopeWeaver 이전 기여 절차</summary>
+
 # ScopeWeaver 기여 안내
 
 [English](CONTRIBUTING.md) · 한국어 · [简体中文](CONTRIBUTING.zh-Hans.md) · [繁體中文](CONTRIBUTING.zh-Hant.md) · [日本語](CONTRIBUTING.ja.md) · [Español](CONTRIBUTING.es.md)
@@ -91,3 +100,5 @@ PR 설명에 실행한 검사와 실행하지 못한 검사를 적어 주세요.
 3. **모든 PR은 머지 전에 관리자가 직접 최종 확인합니다.** 이 확인 없이는 머지하지 않습니다.
 
 릴리스는 머지 전후로 전체 E2E 테스트를 거친 뒤 관리자가 진행합니다.
+
+</details>
